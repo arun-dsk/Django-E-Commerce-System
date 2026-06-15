@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+{% load static %}
+
+    <link rel="stylesheet" href="{% static 'css/Home.css' %}">
+
+
+    
+
+    <div class="hero">
+            <h1>Welcome to India's Best Shopping Experience</h1>
+    </div>
+    <h3>Around 34,213 Products</h3>
+    <h2>Best Sellers</h2>
+    <section class="top3">
+          <div class="ac">
+            <img src="{% static 'img/ac.png'  %}" alt="" width="200px" height="200px">
+            <p>Loyed 4.0</p>
+        </div>
+        <div class="tv">
+            <img src="{% static 'img/tv.png'  %}" alt="" width="200px" height="200px">
+            <p>SONY 4K</p>
+        </div>
+        <div class="wm">
+            <img src="{% static 'img/wm.png'  %}" alt="" width="200px" height="200px">
+            <p>Whirlpool</p>
+        </div>
+        <div class="ref">
+            <img src="{% static 'img/ref.png'  %}" alt="" width="200px" height="200px">
+            <p>LG 4Star</p>
+        </div>
+          <div class="cooler">
+            <img src="{% static 'img/cooler.png'  %}" alt="" width="200px" height="200px">
+            <p>Apple C</p>
+        </div>
+        
+
+
+    </section>
+{% endblock %}
+
+</body>
+</html>

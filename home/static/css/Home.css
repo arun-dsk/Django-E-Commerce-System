@@ -1,0 +1,76 @@
+h3{
+    color: aliceblue;
+    text-align: center;
+    margin-top: 20px;
+}
+h2{
+    margin-top: 20px;
+    color: aliceblue;
+    text-align: center;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.hero{
+    margin-top: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+.top3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding:px 50px;
+    height:auto;
+    background-color: rgb(0, 0, 0);
+}
+.top3 div{
+    border: 1px solid black;
+    padding: 10px;
+    background-color: rgb(0, 0, 0);
+
+    
+}
+.top3 div :hover{
+    height: 210px;
+    width: 210px;
+    transform: scale(1.08);
+    
+}
+
+.top3 img{
+    object-fit:contain;
+    transition: transform 0.4s ease;
+}
+
+.tv p{
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.ref p{
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.wm p{
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.cooler p{
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.ac p{
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

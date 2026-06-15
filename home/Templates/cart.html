@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+{% load static%}
+<link rel="stylesheet" href="{% static 'css/cart.css' %}">
+
+{% if products %}
+    <ol>
+        {% for product in products %}
+            <li>
+                <h3>{{ product.name }}</h3>
+                <p>
+                    <img src="{{product.image.url}}" alt="" width="100px" height="100px" >
+                    Price: ₹{{ product.price }} <br>
+                    Quantity: {{ product.qty }} <br>
+                    Subtotal: ₹{{ product.subtotal }}
+                </p>
+                <form method="POST" action="{% url 'remove_from_cart' product.id %}">
+                    {% csrf_token %}
+                    <button type="submit" class="delete-btn">
+                        Remove
+                    </button>
+                </form>
+
+            </li>
+        {% endfor %}
+    </ol>
+
+    <h3>Total Amount: ₹{{ total }}</h3>
+
+{% else %}
+    <h2>Your cart is empty 🛒</h2>
+    <a href="{% url 'product' %}" class="btn">
+    Add Something
+    </a>
+
+{% endif %}
+
+{% endblock %}

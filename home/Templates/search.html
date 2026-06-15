@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/search.css '%}">
+
+<form method="GET" action="{% url 'search' %}">
+    <input type="text" name="q" placeholder="Search products..." required>
+    <button type="submit">Search</button>
+</form>
+
+
+<ol>
+{% for product in products %}
+    <li>
+        <h3>{{ product.name }}</h3><br>
+        <img src="{{ product.image.url }}" width="50" height="50">
+    </li><br>
+{% empty %}
+    <li>No products found.</li>
+{% endfor %}
+</ol>
+
+{% endblock %}

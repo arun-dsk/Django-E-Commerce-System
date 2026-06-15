@@ -1,0 +1,46 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+li {
+    border: 1px solid white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    width: 50%;
+}
+
+h2{
+    padding: 30px;
+    
+}
+.btn {
+    display: inline-block;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none; 
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-left: 140px;
+}
+
+.btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.delete-btn{
+    color: white;
+    padding: 5px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.delete-btn:hover {
+    background-color: white;
+    color: black;
+}

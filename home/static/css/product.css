@@ -1,0 +1,60 @@
+
+body {
+    background-color: black;
+    color: white;
+    text-align: left;
+}
+
+form select,
+form button {
+    background-color: #333;
+    color: rgb(255, 255, 255);
+    border: 1px solid rgb(255, 254, 254);
+    height: 30px;
+    width: 200px;
+    margin-top: 30px;
+
+
+}
+.btn {
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: white;
+    color: black;
+    transition: 0.3s ease;
+}
+
+
+
+ol {
+    display: block;
+    list-style: decimal;
+    padding-left: 40px;
+    color: white; 
+    padding: 50px;
+}
+li{
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 20px;
+    width: 50%;
+}
+li button{
+    color: white;
+    border: 1px solid white;
+    margin-right: 0px;
+    width: 100px;
+    height: 40px;
+    cursor: pointer;
+}
+li button:hover {
+    background-color: white;
+    color: black;
+}
